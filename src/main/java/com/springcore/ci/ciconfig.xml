@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+  
+  
+  <bean  class="com.springcore.ci.Certi" name="cer">
+     <constructor-arg value="Full Stack Java Developer"/>
+   </bean>
+  
+  
+   <bean  class="com.springcore.ci.Person" name="person">
+     <constructor-arg value="Yash"/>
+     <constructor-arg value="25"/>
+      <constructor-arg ref="cer"/>
+   </bean>
+   
+   <bean class="com.springcore.ci.Addition" name="add">
+     <constructor-arg value="10" />
+     <constructor-arg value="25"/>
+   </bean>
+   
+   
+   
+</beans>
+

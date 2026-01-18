@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+  <!--this is our first bean -->
+    <bean id="emp1" class="com.springcore.collections.Emp">
+        <property name="name" value="Yash" />
+        <property name="phones">
+           <list>
+            <value>95785</value>
+            <value>12345</value>
+            <value>67894</value>
+            </list>
+          </property>   
+         
+        <property name="addresses">
+           <set>
+            <value>hgt</value>
+            <value>wardha</value>
+            <value>nagpur</value>
+            </set>
+        
+        </property>
+         <property name="courses">
+           <map>
+             <entry key="java" value="2month" />
+              <entry key="python" value="3month" />
+               <entry key="c" value="5month" />
+           </map>
+        
+        </property>
+        
+    </bean>
+ 
+</beans>
